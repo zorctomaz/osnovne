@@ -3,7 +3,7 @@
 // Svojo napravo izključiš z obiskom .../?jaz=1, znova vključiš z ?jaz=0.
 (() => {
   const KAM = 'https://api.web3forms.com/submit';
-  const KLJUC = 'VSTAVI-KLJUC';
+  const KLJUC = '5852c85f-2d08-4cbf-ac0b-de8d46abab77';
   const ZAMIK = 3000; // vidna vsaj 3 s, da samodejni pregledovalniki povezav ne štejejo
 
   if (location.hostname !== 'osnovne.fotra.net' || navigator.webdriver) return;
