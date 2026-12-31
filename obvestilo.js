@@ -1,8 +1,8 @@
-// Ob ogledu predstavitvene strani pošlje e-obvestilo na info@fotra.net (prek formsubmit.co).
+// Ob ogledu predstavitvene strani pošlje e-obvestilo na tomaz.zorc@fotra.net (prek formsubmit.co).
 // Brez piškotkov; v sporočilu sta samo ime strani in čas.
 // Svojo napravo izključiš z obiskom .../?jaz=1, znova vključiš z ?jaz=0.
 (() => {
-  const KAM = 'https://formsubmit.co/ajax/info@fotra.net';
+  const KAM = 'https://formsubmit.co/ajax/tomaz.zorc@fotra.net';
   const ZAMIK = 3000; // vidna vsaj 3 s, da samodejni pregledovalniki povezav ne štejejo
 
   if (location.hostname !== 'osnovne.fotra.net' || navigator.webdriver) return;
