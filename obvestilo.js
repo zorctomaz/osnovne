@@ -1,8 +1,9 @@
-// Ob ogledu predstavitvene strani pošlje e-obvestilo na tomaz.zorc@fotra.net (prek formsubmit.co).
+// Ob ogledu predstavitvene strani pošlje e-obvestilo prek web3forms.com. Prejemnika določa ključ, ki je lahko javen.
 // Brez piškotkov; v sporočilu sta samo ime strani in čas.
 // Svojo napravo izključiš z obiskom .../?jaz=1, znova vključiš z ?jaz=0.
 (() => {
-  const KAM = 'https://formsubmit.co/ajax/tomaz.zorc@fotra.net';
+  const KAM = 'https://api.web3forms.com/submit';
+  const KLJUC = 'VSTAVI-KLJUC';
   const ZAMIK = 3000; // vidna vsaj 3 s, da samodejni pregledovalniki povezav ne štejejo
 
   if (location.hostname !== 'osnovne.fotra.net' || navigator.webdriver) return;
@@ -25,10 +26,9 @@
       keepalive: true,
       headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
       body: JSON.stringify({
-        _subject: 'Ogled strani: ' + document.title,
-        _url: 'https://osnovne.fotra.net/',
-        _template: 'table',
-        _captcha: 'false',
+        access_key: KLJUC,
+        subject: 'Ogled strani: ' + document.title,
+        from_name: 'Predstavitvene strani',
         Podjetje: document.title,
         Stran: location.origin + location.pathname,
         'Čas': cas,
